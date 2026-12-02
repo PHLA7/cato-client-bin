@@ -6,35 +6,11 @@ This is a fork of the AUR package `cato-client-bin`, hosted on GitHub because AU
 
 ## Install
 
-Choose one of the install options below, then continue to the Post-install section to enable the services.
-
-### Option 1: paru
-
-AUR helpers cannot install from an arbitrary Git URL by name, so clone first and build from the directory:
-
-```
-git clone https://github.com/PHLA7/cato-client-bin.git
-cd cato-client-bin
-paru -Bi .        # paru: build and install from the local PKGBUILD
-```
-
-### Option 2: yay
-
-```
-git clone https://github.com/PHLA7/cato-client-bin.git
-cd cato-client-bin
-yay -Bi .         # yay: build and install from the local PKGBUILD
-```
-
-### Option 3: plain makepkg (no helper)
-
 ```
 git clone https://github.com/PHLA7/cato-client-bin.git
 cd cato-client-bin
 makepkg -si
 ```
-
-Pacman installs the dependencies (GTK3, `libayatana-appindicator`, and others) automatically.
 
 ## Post-install
 
