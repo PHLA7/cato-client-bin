@@ -1,0 +1,16 @@
+post_install() {
+	echo ":: Enable the Cato services with:"
+	echo "     systemctl enable --now cato-client.service cato-dem.service"
+	echo ":: Then connect with 'cato-sdp' (CLI) or the 'Cato SDP' desktop app."
+}
+
+post_upgrade() {
+	rm -f /run/cato-sdp.*
+	echo ":: Restart the Cato services to run the new version:"
+	echo "     systemctl restart cato-client.service cato-dem.service"
+	echo ":: and restart the 'Cato SDP' tray app if it is running."
+}
+
+post_remove() {
+	rm -f /run/cato-sdp.*
+}
