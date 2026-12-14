@@ -32,6 +32,8 @@ sudo systemctl restart cato-client.service cato-dem.service
 
 Restart the "Cato SDP" tray app too if it is running.
 
+To check whether Cato has released a newer client than the one in `PKGBUILD`, run `./check-update.sh` (exit code 0 = up to date, 1 = update available, 2 = error).
+
 ## Notes
 
 - The Cato root CA is registered through p11-kit (`/usr/share/ca-certificates/trust-source/anchors/`).
